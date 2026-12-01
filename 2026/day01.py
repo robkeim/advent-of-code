@@ -8,7 +8,9 @@ def part1():
 
 
 def part2():
-    pass
+    counts = Counter([int(number.strip()) for number in open("day01.txt").readlines()])
+    counts = sorted(counts.items(), key=lambda x: x[1], reverse=True)
+    print(counts[-1][0] * counts[-2][0] * counts[-3][0])
 
 
 def main():
