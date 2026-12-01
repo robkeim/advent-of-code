@@ -1,0 +1,6 @@
+# PyCharm
+.idea/
+
+# Prevent accidentally checking in the inputsi
+*.txt
+
