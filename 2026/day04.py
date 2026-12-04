@@ -39,7 +39,8 @@ def min_instructions(barcode):
 
 
 def part2():
-    pass
+    barcode = "".join([line.strip() for line in open("day04.txt").readlines()])
+    print(min_instructions(barcode))
 
 
 def main():
